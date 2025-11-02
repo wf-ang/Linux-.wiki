@@ -8,3 +8,5 @@ https://askubuntu.com/questions/1411104/unable-to-update-snap-store-cannot-refre
 2.多python版本管理，参考：https://www.cnblogs.com/lshan/p/16579671.html
 
 3.切换python版本导致apt-pkg模块损坏处理办法：https://www.cnblogs.com/ArsenalfanInECNU/p/16931991.html
+
+4.设置丢失问题：https://www.cnblogs.com/KoiC/p/17110953.html
