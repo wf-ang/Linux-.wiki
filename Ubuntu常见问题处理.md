@@ -4,3 +4,5 @@ Ubuntu常见问题处理
 
 https://askubuntu.com/questions/1411104/unable-to-update-snap-store-cannot-refresh-snap-store-snap-snap-store-ha
 <img width="642" height="307" alt="image" src="https://github.com/user-attachments/assets/e6f73cc0-1eb7-49f7-b662-0166ebf0cb3a" />
+
+2.多python版本管理，参考：https://www.cnblogs.com/lshan/p/16579671.html
