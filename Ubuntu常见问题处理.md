@@ -10,3 +10,6 @@ https://askubuntu.com/questions/1411104/unable-to-update-snap-store-cannot-refre
 3.切换python版本导致apt-pkg模块损坏处理办法：https://www.cnblogs.com/ArsenalfanInECNU/p/16931991.html
 
 4.设置丢失问题：https://www.cnblogs.com/KoiC/p/17110953.html
+
+5.更新python后terminator打不开：https://stackoverflow.com/questions/53273815/no-module-named-cairo-python-and-pip
+sudo ln -s /usr/lib/python3/dist-packages/cairo/_cairo.cpython-310-x86_64-linux-gnu.so /usr/lib/python3/dist-packages/cairo/_cairo.cpython-311-x86_64-linux-gnu.so
